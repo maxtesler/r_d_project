@@ -1,0 +1,6 @@
+.DS_Store
+.venv/
+__pycache__/
+spark-warehouse/
+datalake/**/_temporary/
+*.crc
